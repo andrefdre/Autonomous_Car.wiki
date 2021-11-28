@@ -1,7 +1,7 @@
 # Autonomous Car - Wiki Page
 <div align="center">
   <a href="https://github.com/othneildrew/Best-README-Template">
-    <img src="Images/Logo.jpg" alt="Logo" width="400" height="300">
+    <img src="https://github.com/andrefdre/Autonomous_Car/blob/main/Images/Logo.jpg" alt="Logo" width="400" height="300">
   </a>
 This is the main page where I will explain the main features of this project and try to explain how they work.
 
