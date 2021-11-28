@@ -23,7 +23,7 @@ For the Specific Wiki pages consult:
 <ol>
     <li><a href="https://github.com/andrefdre/Autonomous_Car/wiki/Code">Code</a></li>
     <li><a href="https://github.com/andrefdre/Autonomous_Car/wiki/Eletronics">Eletronics</a> </li> 
-    <li><a href="https://github.com/embeddedartistry/arduino-printf">Mechanical Components</a></li>
+    <li><a href="https://github.com/andrefdre/Autonomous_Car/wiki/Mechanical-Components">Mechanical Components</a></li>
   </ol>
 
 ## Contact
