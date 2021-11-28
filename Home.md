@@ -22,7 +22,7 @@ For the code to work it requires some dependencies:
 For the Specific Wiki pages consult: 
 <ol>
     <li><a href="https://github.com/andrefdre/Autonomous_Car/wiki/Code">Code</a></li>
-    <li><a href="https://forum.hobbycomponents.com/viewtopic.php?t=2034">Eletronics</a> </li> 
+    <li><a href="https://github.com/andrefdre/Autonomous_Car/wiki/Eletronics">Eletronics</a> </li> 
     <li><a href="https://github.com/embeddedartistry/arduino-printf">Mechanical Components</a></li>
   </ol>
 
