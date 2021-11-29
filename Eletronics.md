@@ -1,3 +1,4 @@
+# Electronics - Wiki Page
 In this page I will explain the electronics. 
 
 This is the components I used in this project and where i bought them:

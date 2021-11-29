@@ -1,3 +1,4 @@
+# 3D Printing - Wiki Page
 <p>
 In this page I will explain some parameters I used to 3D printing and why i chose to buy some components instead of 3D printing.
 
