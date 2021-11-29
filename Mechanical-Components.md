@@ -5,5 +5,7 @@ The main components I decided not to be made out of plastic was all the axis and
 The gears where all 3D printed except the pinion gear of the motor, this one was bought and has a module of 32DP and 16 teeth.
 
 The parameters that I mainly use are this:
-
- test123
+<p float="left">
+  <img src="https://github.com/andrefdre/Autonomous_Car/blob/main/Images/3D_parameters_1.png" width="100" />
+  <img src="https://github.com/andrefdre/Autonomous_Car/blob/main/Images/3D_parameters_2.png" width="100" /> 
+</p>
