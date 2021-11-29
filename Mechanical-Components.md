@@ -6,6 +6,6 @@ The gears where all 3D printed except the pinion gear of the motor, this one was
 
 The parameters that I mainly use are this:
 <p float="left">
-  <img src="https://github.com/andrefdre/Autonomous_Car/blob/main/Images/3D_parameters_1.png" width="50%" />
-  <img src="https://github.com/andrefdre/Autonomous_Car/blob/main/Images/3D_parameters_2.png" width="50%" /> 
+  <img src="https://github.com/andrefdre/Autonomous_Car/blob/main/Images/3D_parameters_1.png" width="45%" />
+  <img src="https://github.com/andrefdre/Autonomous_Car/blob/main/Images/3D_parameters_2.png" width="45%" /> 
 </p>
