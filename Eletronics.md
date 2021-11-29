@@ -13,11 +13,13 @@ This is the components I used in this project and where i bought them:
     <li><a href="https://pt.aliexpress.com/item/4001276857056.html?spm=a2g0o.productlist.0.0.11085c5eBWR0vj&algo_pvid=f70a4380-2e9b-427e-8d1a-d99e2332ff7f&algo_exp_id=f70a4380-2e9b-427e-8d1a-d99e2332ff7f-0&pdp_ext_f=%7B%22sku_id%22%3A%2210000015576306942%22%7D">Joystick</a></li>
     <li><a href="">Push buttons</a></li>
   </ol>
- The motor, esc and batterys weren't bought on those links but those have the same characteristics. 
+
+<p>
+The motor, esc and batterys weren't bought on those links but those have the same characteristics. 
 
 If I decided to buy the motor again I would't choose a sensorless motor since they need speed to know it's actual position, using the back emf, so they can create the correct magnetic field rotation.
 I would choose a sensored motor since they don't have jitter when accelerating from a standing point since they can calculate the required rotating magnetic field all the time.
-
+</p>
 <p>
 <img src="https://github.com/andrefdre/Autonomous_Car/blob/main/Images/Schematic_Car.jpg" width="70%" />
 </p>
