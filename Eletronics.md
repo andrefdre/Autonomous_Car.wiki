@@ -20,6 +20,10 @@ The motor, esc and batterys weren't bought on those links but those have the sam
 If I decided to buy the motor again I would't choose a sensorless motor since they need speed to know it's actual position, using the back emf, so they can create the correct magnetic field rotation.
 I would choose a sensored motor since they don't have jitter when accelerating from a standing point since they can calculate the required rotating magnetic field all the time.
 </p>
+<p >
+Until this point I have no schematics for the controller since it was just made a long time ago and just upgraded as the project advanced so never had to be remade.
+While for the car there is the schematic that follows with the connections needed for making the PCB.
+</p>    
 <p>
 <img src="https://github.com/andrefdre/Autonomous_Car/blob/main/Images/Schematic_Car.jpg" width="70%" />
 </p>
