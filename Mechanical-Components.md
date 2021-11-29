@@ -7,8 +7,9 @@ The gears where all 3D printed except the pinion gear of the motor, this one was
 The 3D printer that I use isn't a very good one nowadays and is from a chinese company but still was able to print with decent quality. Which proves that anyone can print all the components without any special equipment, it just needed to have some special attention to some parameters mainly the first layer speed which helps with the addison of the print and the travel speed since my printer above 40mm/s skipped some steps, sometimes ruining the print.
 
 My printer is a Alfawise U20 as shown in the next figure.
+<p>
 <img src="https://github.com/andrefdre/Autonomous_Car/blob/main/Images/3D_Printer.png" width="45%" />
-
+</p>
 The parameters that I mainly use are this:
 <p float="left" align="center">
   <img src="https://github.com/andrefdre/Autonomous_Car/blob/main/Images/3D_parameters_1.png" width="45%" />
